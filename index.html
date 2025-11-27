@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicios HTML, CSS y JS Combinados</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <h1>Ejercicios Extra con JavaScript</h1>
+    </header>
+
+    <section id="ejercicio-color">
+        <h2>1. Cambiar Color de Fondo</h2>
+        <button id="colorBtn" class="styled-btn">Cambiar color</button>
+    </section>
+
+    <hr>
+
+    <section id="ejercicio-formulario">
+        <h2>2. Validador de Formulario Simple</h2>
+        <form id="simpleForm" class="styled-form">
+            <label for="nombre">Nombre:</label>
+            <input type="text" id="nombre" name="nombre">
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email">
+
+            <button type="submit" class="styled-btn">Enviar</button>
+            <p id="mensajeError" class="error-message"></p>
+        </form>
+    </section>
+
+    <hr>
+
+    <section id="ejercicio-dropdown">
+        <h2>3. Menú Desplegable</h2>
+        <div class="dropdown">
+            <button id="menuBtn" class="styled-btn">Menú</button>
+            
+            <div id="dropdownMenu" class="dropdown-content">
+                <a href="#">Uno</a>
+                <a href="#">Dos</a>
+                <a href="#">Tres</a>
+            </div>
+        </div>
+    </section>
+
+    <hr>
+
+    <section id="ejercicio-galeria">
+        <h2>4. Galería de Imágenes</h2>
+        <div class="main-image-container">
+            <img id="mainImage" src="https://picsum.photos/600/400?random=1" alt="Imagen principal" class="main-image">
+        </div>
+
+        <div class="thumbnails-container" id="thumbnailsContainer">
+        </div>
+    </section>
+
+    <hr>
+
+    <section id="ejercicio-contador">
+        <h2>5. Contador con Botones</h2>
+        <div class="counter-container">
+            <div id="counterValue" class="counter-display">0</div>
+            
+            <div class="button-group">
+                <button id="subtractBtn" class="counter-btn subtract-btn styled-btn">Restar</button>
+                <button id="addBtn" class="counter-btn add-btn styled-btn">Sumar</button>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>

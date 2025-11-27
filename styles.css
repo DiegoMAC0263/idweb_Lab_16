@@ -1,0 +1,175 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f8f8f8;
+    color: #333;
+    padding: 20px;
+    line-height: 1.6;
+    transition: background-color 0.5s ease;
+}
+
+h1, h2 {
+    color: #3498db;
+    text-align: center;
+}
+
+section {
+    max-width: 800px;
+    margin: 30px auto;
+    padding: 20px;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+hr {
+    border: 0;
+    height: 1px;
+    background-color: #ccc;
+    margin: 40px 0;
+}
+
+.styled-btn {
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    border: none;
+    border-radius: 5px;
+    background-color: #3498db;
+    color: white;
+    transition: background-color 0.3s ease, transform 0.1s;
+    margin: 5px;
+}
+
+.styled-btn:hover {
+    background-color: #2980b9;
+}
+
+.styled-btn:active {
+    transform: scale(0.98);
+}
+
+.styled-form label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+.styled-form input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box; 
+    transition: border-color 0.3s;
+}
+
+.styled-form input.invalid {
+    border-color: #e74c3c;
+}
+
+.error-message {
+    color: #e74c3c;
+    margin-top: 15px;
+    font-weight: bold;
+    text-align: center;
+}
+
+/* --- EJERCICIO 3:*/
+#ejercicio-dropdown {
+    text-align: right;
+}
+.dropdown {
+    position: relative; 
+    display: inline-block;
+}
+
+.dropdown-content {
+    display: none; 
+    position: absolute; 
+    background-color: #f9f9f9;
+    min-width: 160px;
+    box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+    z-index: 10; 
+    top: 100%; 
+    left: 0;
+    border-radius: 0 0 5px 5px;
+}
+
+.dropdown-content a {
+    color: black;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+}
+
+.dropdown-content a:hover {
+    background-color: #ddd;
+}
+
+.dropdown-content.show {
+    display: block;
+}
+
+.main-image-container {
+    max-width: 600px;
+    margin: 20px auto;
+    border: 1px solid #ddd;
+}
+
+.main-image {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.thumbnails-container {
+    display: flex;
+    justify-content: center;
+    gap: 10px; 
+    max-width: 600px;
+    margin: 20px auto;
+}
+
+.thumbnail {
+    width: 20%; 
+    height: 100px;
+    object-fit: cover;
+    cursor: pointer;
+    border: 2px solid transparent;
+    transition: border-color 0.3s;
+}
+
+.thumbnail:hover {
+    border-color: #3498db;
+}
+
+#ejercicio-contador .counter-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.counter-display {
+    font-size: 5em;
+    font-weight: bold;
+    margin: 20px 0;
+    transition: color 0.3s;
+    color: #2c3e50;
+}
+
+.counter-display.negative {
+    color: #e74c3c;
+}
+
+.button-group {
+    display: flex;
+    gap: 15px;
+}
+
+.subtract-btn {
+    background-color: #e74c3c;
+}
+.subtract-btn:hover {
+    background-color: #c0392b;
+}
